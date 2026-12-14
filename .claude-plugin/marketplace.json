@@ -1,0 +1,14 @@
+{
+  "name": "rgildea-agent-skills",
+  "description": "Portable agent workflow skills",
+  "owner": {
+    "name": "rgildea"
+  },
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Sprint review and kickoff, starting a story, watching a PR, spikes that end in a decision"
+    }
+  ]
+}

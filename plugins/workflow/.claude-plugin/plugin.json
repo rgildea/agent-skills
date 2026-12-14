@@ -1,0 +1,8 @@
+{
+  "name": "workflow",
+  "description": "Sprint review and kickoff, starting a story, watching a PR, spikes that end in a decision. The method only: each project keeps its own names in its repo docs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "rgildea"
+  }
+}
